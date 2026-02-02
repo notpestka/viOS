@@ -261,11 +261,12 @@ void setup() {
   Serial.println("Version: " + sysver);
   
   tft.init();
-  tft.setRotation(3);
+  tft.invertDisplay(true);
+  tft.setRotation(0);
 
   touchSPI.begin(TOUCH_SCLK, TOUCH_MISO, TOUCH_MOSI, TOUCH_CS);
   touch.begin(touchSPI);
-  touch.setRotation(2);
+  touch.setRotation(3);
 
   showBootLogo();
   drawMainMenu();
