@@ -12,7 +12,7 @@ TFT_eSPI tft = TFT_eSPI();
 XPT2046_Touchscreen touch(TOUCH_CS, TOUCH_IRQ);
 SPIClass touchSPI(VSPI);
 
-// SCREEN - obrócony poziomo
+// SCREEN - obrÃ³cony poziomo
 int screenWidth = 240;
 int screenHeight = 320;
 int appSize = 40;
@@ -265,7 +265,7 @@ void setup() {
 
   touchSPI.begin(TOUCH_SCLK, TOUCH_MISO, TOUCH_MOSI, TOUCH_CS);
   touch.begin(touchSPI);
-  touch.setRotation(3);
+  touch.setRotation(2);
 
   showBootLogo();
   drawMainMenu();
